@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav>
+  <div>Sinh viên</div>
+  <div>
+    <a href="#" onclick="logout()">Logout</a>
+  </div>
+</nav>
+
+<div class="container">
+
+<h2>Thông tin cá nhân</h2>
+<div id="info"></div>
+
+<input id="newName" placeholder="Tên mới">
+<button onclick="updateProfile()">Cập nhật</button>
+
+<h2>Danh sách lớp</h2>
+<table>
+<tr><th>ID</th><th>Tên lớp</th><th></th></tr>
+<tbody id="classes"></tbody>
+</table>
+
+</div>
+
+<script src="js/app.js"></script>
+<script>
+loadProfile()
+loadClasses()
+</script>
+
+</body>
+</html>

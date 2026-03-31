@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>About</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div>DAU Portal</div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h2>Thông tin sinh viên</h2>
+  <div id="about"></div>
+</div>
+
+<script>
+fetch("http://localhost:5000/about")
+.then(res => res.json())
+.then(data => {
+  document.getElementById("about").innerHTML = `
+    <p><b>Họ tên:</b> ${data.name}</p>
+    <p><b>MSSV:</b> ${data.student_id}</p>
+    <p><b>Lớp:</b> ${data.class}</p>
+  `
+})
+</script>
+
+</body>
+</html>

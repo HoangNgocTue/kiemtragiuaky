@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav>
+  <div>Giáo viên</div>
+  <div>
+    <a href="#" onclick="logout()">Logout</a>
+  </div>
+</nav>
+
+<div class="container">
+
+  <!-- ===== CREATE CLASS ===== -->
+  <div class="card">
+    <h2>Tạo lớp học</h2>
+    <input id="className" placeholder="Tên lớp">
+    <button onclick="createClass()">Tạo lớp</button>
+  </div>
+
+  <!-- ===== CLASS LIST ===== -->
+  <h2>Lớp của tôi</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Tên lớp</th>
+      </tr>
+    </thead>
+    <tbody id="myClasses"></tbody>
+  </table>
+
+  <!-- ===== STUDENT LIST ===== -->
+  <h2>Danh sách sinh viên</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Tên</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody id="students"></tbody>
+  </table>
+
+</div>
+
+<script src="js/app.js"></script>
+<script>
+loadStudents()
+loadMyClasses()
+</script>
+
+</body>
+</html>
